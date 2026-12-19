@@ -1,0 +1,9 @@
+# 本地依赖与模型缓存（体积很大，不入库）
+.deps/
+.cache/
+.venv/
+.vscode/
+
+# Python 缓存
+__pycache__/
+*.pyc
